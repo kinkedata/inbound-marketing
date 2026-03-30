@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \":*)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//c/laragon/www/CourtAvenue/inbound-marketing/**)",
+      "Bash(done)"
+    ]
+  }
+}

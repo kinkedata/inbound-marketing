@@ -1,0 +1,35 @@
+# Ignore outputs - no commitear generados sin revisar
+outputs/
+temp/
+
+# Ignore environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+*.swp
+*~
+.vscode/settings.json
+
+# Node modules
+node_modules/
+
+# IDE
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
+*.backup
+
+# Logs
+*.log
+
+# Temporal
+.tmp/
+cache/
+
+# Solo track documentación base, agentes y skills
+# No commitear outputs generados

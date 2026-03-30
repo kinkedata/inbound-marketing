@@ -1,0 +1,214 @@
+================================================================================
+                    TELCEL EMPRESAS - INBOUND MARKETING
+                         PROYECTO CONFIGURADO
+================================================================================
+
+📂 ESTRUCTURA CREADA:
+================================================================================
+
+telcel-inbound-marketing/
+│
+├── 📄 CLAUDE.md                  ← LEER PRIMERO: Contexto proyecto completo
+├── 📄 README.md                  ← Instrucciones de uso
+├── 📄 SETUP.md                   ← Guía de configuración inicial
+│
+├── .vscode/
+│   └── mcp.json                  ← Configuración MCP servers VS Code
+│
+├── documentation/ (POR COMPLETAR - VER SETUP.MD)
+│   ├── brand/                    ← Guía de marca Telcel
+│   ├── verticals/                ← 7 archivos de verticales
+│   └── media-plan/               ← Plan de medios Abril 2025
+│
+├── agents/
+│   ├── pillar-pages/
+│   │   └── AGENT.md              ✅ 7 Pillar Pages para HubSpot
+│   └── blog-notes/
+│       └── AGENT.md              ✅ 9 Blog Notes para AEM
+│   └── newsletters/              (POR CREAR)
+│   └── landing-pages/            (POR CREAR)
+│   └── boletines/                (POR CREAR)
+│
+├── skills/
+│   ├── copywriting.md            ✅ Guía de escritura profesional
+│   ├── seo-optimization.md       ✅ Optimización SEO completa
+│   ├── hubspot-formatting.md     (POR CREAR)
+│   ├── aem-formatting.md         (POR CREAR)
+│   └── content-strategy.md       (POR CREAR)
+│
+├── templates/ (POR CREAR)
+│   ├── pillar-page-template.md
+│   ├── blog-template.md
+│   └── email-template.html
+│
+└── outputs/                      ← Aquí irán todos los archivos generados
+    ├── pillar-pages/
+    ├── blog-notes/
+    ├── newsletters/
+    ├── landing-pages/
+    └── boletines/
+
+
+🎯 META DEL PROYECTO:
+================================================================================
+
+20 piezas de contenido inbound marketing:
+
+  7 PILLAR PAGES (HubSpot)
+  ├─ Transformación Digital
+  ├─ Seguridad en Comunicaciones
+  ├─ Productividad y Colaboración Remota
+  ├─ IoT y Conectividad Industrial
+  ├─ Cloud Computing y Infraestructura
+  ├─ Análisis de Datos y Business Intelligence
+  └─ Continuidad Operacional y Disaster Recovery
+
+  9 BLOG NOTES (AEM)
+  ├─ Migración a Cloud: 5 errores comunes
+  ├─ Automatización de procesos: ROI en 6 meses
+  ├─ IA en la empresa: Casos de uso reales
+  ├─ Zero Trust Architecture: Protección remota
+  ├─ Encriptación end-to-end: Cumplimiento normativo
+  ├─ Comunicaciones unificadas: +40% productividad
+  ├─ VPN corporativo vs. SASE: ¿Cuál elegir?
+  ├─ 5G Industrial: Transformación manufacturing
+  └─ Real-time Analytics: Decisiones con datos
+
+  2 NEWSLETTERS (HubSpot)
+  ├─ Newsletter 1
+  └─ Newsletter 2
+
+  2 LANDING PAGES (HubSpot)
+  ├─ Ebook/Guía descargable
+  └─ Whitepaper/Case Study descargable
+
+  1 BOLETÍN (HubSpot)
+  └─ Boletín mensual
+
+
+🚀 CÓMO EMPEZAR (5 MINUTOS):
+================================================================================
+
+1. ABRIR PROYECTO EN VS CODE:
+   $ cd /home/claude/telcel-inbound-marketing
+   $ code .
+
+2. ACTIVAR CLAUDE CODE:
+   - Mac/Linux: Ctrl+Alt+I
+   - Windows: Ctrl+Alt+I
+   - O clic en icono Claude en sidebar
+
+3. SELECCIONAR AGENT MODE:
+   - En dropdown de chat: selecciona "Agent"
+   - Click en herramientas: configura MCP servers
+
+4. LEER DOCUMENTACIÓN:
+   - Abre CLAUDE.md (contexto general)
+   - Abre README.md (instrucciones)
+   - Abre SETUP.md (antes de crear contenido)
+
+5. CREAR CONTENIDO:
+   @pillar-page-strategist
+   Crea pillar page sobre "Cloud Computing y Infraestructura"
+
+
+✅ QUÉ ESTÁ LISTO:
+================================================================================
+
+  ✅ Estructura completa de carpetas
+  ✅ Archivo CLAUDE.md (contexto proyecto)
+  ✅ Agente: Pillar Page Strategist (AGENT.md)
+  ✅ Agente: Blog Content Creator (AGENT.md)
+  ✅ Skill: Copywriting (guide completa)
+  ✅ Skill: SEO Optimization (framework)
+  ✅ Configuración MCP (.vscode/mcp.json)
+  ✅ README.md (instrucciones)
+  ✅ SETUP.md (guía de inicialización)
+
+
+🔧 FALTA POR COMPLETAR:
+================================================================================
+
+DOCUMENTACIÓN BASE (Antes de generar contenido):
+  ⚠️  /documentation/brand/brand-guidelines.md
+  ⚠️  /documentation/verticals/[7 archivos].md
+  ⚠️  /documentation/media-plan/plan-abril-2025.md
+
+AGENTES ADICIONALES:
+  ⚠️  /agents/newsletters/AGENT.md
+  ⚠️  /agents/landing-pages/AGENT.md
+  ⚠️  /agents/boletines/AGENT.md
+
+SKILLS ADICIONALES:
+  ⚠️  /skills/hubspot-formatting.md
+  ⚠️  /skills/aem-formatting.md
+  ⚠️  /skills/content-strategy.md
+
+TEMPLATES:
+  ⚠️  /templates/pillar-page-template.md
+  ⚠️  /templates/blog-template.md
+  ⚠️  /templates/email-template.html
+
+
+📋 SIGUIENTE PASO:
+================================================================================
+
+Enrique, ahora tienes dos opciones:
+
+OPCIÓN A: Completo Automatizado (Recomendado)
+   → Yo creo toda la documentación base (brand, verticals, media-plan)
+   → Yo creo agentes adicionales (emails, landing pages)
+   → Yo creo skills y templates faltantes
+   → Luego puedes generar todas las 20 piezas de contenido
+
+OPCIÓN B: Documentación Primero
+   → Tú completas la documentación base en /documentation/
+   → Yo creo los agentes y skills después
+   → Luego generamos contenido
+
+¿Cuál prefieres?
+
+Si quieres OPCIÓN A, avísame y continúo creando:
+  1. Brand guidelines completa para Telcel Empresas
+  2. Descripción de 7 verticales
+  3. Plan de medios detallado para Abril
+  4. 3 agentes adicionales (emails, landing pages, boletín)
+  5. 3 skills adicionales (formatting tools)
+  6. 3 templates base
+
+
+🎓 DOCUMENTACIÓN DE REFERENCIA:
+================================================================================
+
+LOCAL:
+  • CLAUDE.md          - Contexto proyecto
+  • README.md          - Instrucciones
+  • SETUP.md           - Configuración
+  • /agents/*/AGENT.md - Definición agentes
+  • /skills/*.md       - Guías especialización
+
+EXTERNO:
+  • HubSpot: https://knowledge.hubspot.com/
+  • AEM: https://experienceleague.adobe.com/
+  • SEO: https://support.google.com/webmasters/
+
+
+📞 NOTES:
+================================================================================
+
+- Todo está en /home/claude/telcel-inbound-marketing/
+- Los archivos generados irán a /outputs/
+- MCP servers configurados en .vscode/mcp.json
+- Project es versionable con git (incluyo .gitignore)
+- Estructura es escalable para agregar más contenido
+
+
+================================================================================
+PROYECTO LISTO PARA USAR EN CLAUDE CODE + VS CODE
+================================================================================
+
+Creado: Marzo 28, 2025
+Status: Ready to generate content
+Next: Completa documentación base o avísame para automatizar
+
+================================================================================

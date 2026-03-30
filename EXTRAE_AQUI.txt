@@ -1,0 +1,110 @@
+# 📦 INSTRUCCIONES DE EXTRACCIÓN
+
+## ¡Hola Enrique!
+
+Este ZIP contiene toda la estructura del proyecto **Inbound Marketing Telcel Empresas**.
+
+### 🚀 Pasos para extraer y configurar:
+
+#### 1. **Extrae el ZIP**
+   - Click derecho en `inbound-marketing.zip`
+   - Selecciona: "Extraer aquí" o "Extract All"
+   - Espera a que se complete
+
+#### 2. **Mueve la carpeta al lugar correcto**
+   - Veras una carpeta llamada `inbound-marketing`
+   - Muévela a: `C:\laragon\www\CourtAvenue\`
+   - Ruta final debe ser: `C:\laragon\www\CourtAvenue\inbound-marketing\`
+
+#### 3. **Abre en VS Code**
+   - Abre VS Code
+   - File → Open Folder
+   - Selecciona: `C:\laragon\www\CourtAvenue\inbound-marketing`
+   - ¡Listo!
+
+#### 4. **Lee la documentación**
+   - Abre el archivo: `CLAUDE.md`
+   - Este archivo explica todo el proyecto
+
+---
+
+## 📂 Estructura dentro del ZIP
+
+```
+inbound-marketing/
+├── CLAUDE.md                    ← Contexto del proyecto
+├── README.md                    ← Cómo usar Claude Code
+├── SETUP.md                     ← Config avanzada
+├── EMPEZAR_AQUI.md              ← Quick start
+├── PROYECTO_RESUMEN.txt         ← Resumen visual
+│
+├── .vscode/
+│   └── mcp.json                 ← Config MCP para VS Code
+│
+├── agents/
+│   ├── pillar-pages/
+│   │   └── AGENT.md             ✅ Para crear pillar pages
+│   ├── blog-notes/
+│   │   └── AGENT.md             ✅ Para crear blog notes
+│   ├── newsletters/             (vacía - por crear)
+│   ├── landing-pages/           (vacía - por crear)
+│   └── boletines/               (vacía - por crear)
+│
+├── skills/
+│   ├── copywriting.md           ✅ Guía de escritura
+│   ├── seo-optimization.md      ✅ Guía SEO
+│   ├── hubspot-formatting.md    (por crear)
+│   ├── aem-formatting.md        (por crear)
+│   └── content-strategy.md      (por crear)
+│
+├── documentation/
+│   ├── brand/                   ⚠️ TÚ COMPLETAS
+│   ├── verticals/               ⚠️ TÚ COMPLETAS
+│   └── media-plan/              ⚠️ TÚ COMPLETAS
+│
+├── templates/                   (por crear)
+│
+└── outputs/                     (se llena automáticamente)
+    ├── pillar-pages/
+    ├── blog-notes/
+    ├── newsletters/
+    ├── landing-pages/
+    └── boletines/
+```
+
+---
+
+## ✅ Verificación después de extraer
+
+Después de extraer, deberías ver estos archivos:
+
+- ✅ CLAUDE.md
+- ✅ README.md
+- ✅ SETUP.md
+- ✅ EMPEZAR_AQUI.md
+- ✅ PROYECTO_RESUMEN.txt
+- ✅ .vscode/mcp.json
+- ✅ agents/pillar-pages/AGENT.md
+- ✅ agents/blog-notes/AGENT.md
+- ✅ skills/copywriting.md
+- ✅ skills/seo-optimization.md
+
+Si ves todos estos archivos: ✅ **¡Extracción exitosa!**
+
+---
+
+## 🚀 Próximo paso
+
+1. Abre VS Code
+2. File → Open Folder → `C:\laragon\www\CourtAvenue\inbound-marketing`
+3. Abre el archivo `CLAUDE.md`
+4. Lee las instrucciones
+
+---
+
+**¿Problemas?**
+
+Si algo no funciona después de extraer:
+- Verifica que la ruta sea exacta: `C:\laragon\www\CourtAvenue\inbound-marketing\`
+- Abre PowerShell en esa carpeta y ejecuta: `dir`
+- Deberías ver los archivos listados

@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@anthropic-ai/mcp-server-filesystem", "/home/claude/telcel-inbound-marketing"],
+      "disabled": false,
+      "description": "Acceso a archivos del proyecto"
+    },
+    "web-browser": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-playwright"],
+      "disabled": false,
+      "description": "Research en web y análisis competitivo"
+    },
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      },
+      "disabled": true,
+      "description": "Integración GitHub (opcional)"
+    }
+  },
+  "customSettings": {
+    "context": {
+      "maxTokens": 100000,
+      "compactionThreshold": 80000
+    },
+    "tools": {
+      "enabledByDefault": true,
+      "requireConfirmation": ["shell", "delete"]
+    },
+    "hooks": {
+      "preToolUse": false,
+      "postToolUse": false
+    }
+  }
+}
